@@ -1,0 +1,23 @@
+body {
+    background: #10101c;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+.game {
+    background: #25253a;
+    padding: 30px;
+    margin: 30px auto;
+    width: 300px;
+    border-radius: 15px;
+}
+
+button {
+    background: #ff4081;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

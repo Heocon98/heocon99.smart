@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>My Gaming Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>MY GAMING WEBSITE</h1>
+    <p>Chào mừng đến với thế giới trò chơi!</p>
+
+    <div class="game">
+        <h2>Game 1: Đoán số</h2>
+        <button onclick="playGame()">Chơi ngay</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
